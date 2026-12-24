@@ -11,7 +11,7 @@ AI Engineer with 2 years of industry experience (Cognizant, SmartBots.ai) and an
 | [EduAgent](https://github.com/gadisailahari/EduAgent_personaltutor) · [live](https://tutor-production-813c0a94.up.railway.app) | AI tutor that turns your own notes into spoken, step-by-step whiteboard lessons and quizzes. Multi-agent back end, safety guard, per-user cost metering. | Python, LangGraph, Claude, FAISS, React, PostgreSQL |
 | [Luna](https://github.com/gadisailahari/job_assistant) | Self-hosted job-search assistant: daily job search, LLM fit scoring, tailored resume PDFs, and a Chrome extension. | TypeScript, Fastify, PostgreSQL, Chrome MV3 |
 | [Pulse & Plate](https://github.com/gadisailahari/pulse-and-plate) (Purdue team project) | Hypertension risk model (XGBoost, AUC 0.802) with SHAP, plus RAG diet plans that code re-checks against USDA tables. | XGBoost, SHAP, FastAPI, PostgreSQL |
-| Telecom support agents · [interface prototype](https://github.com/gadisailahari/telecom-demo) | Five-agent LangGraph customer-support system with RAG, memory, PII scrubbing and human escalation. The public link shows the interface design. | LangGraph, ChromaDB, Twilio |
+| [Telecom customer support multi-agent system](https://github.com/gadisailahari/telecom-demo) | Five-agent LangGraph customer-support system with RAG, memory, PII scrubbing and human escalation. | LangGraph, ChromaDB, Twilio |
 
 #### Tools I use
 
